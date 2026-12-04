@@ -1,0 +1,16 @@
+# Perfil "it": pruebas de integración automáticas. La base la provee Testcontainers.
+# Estos valores existen solo para las pruebas: no son credenciales de ningún entorno real.
+
+evaly:
+  security:
+    jwt:
+      secret: it-only-secret-not-used-anywhere-else-0123456789
+    cookie:
+      path: /api/
+      secure: true
+    allowed-origins: http://localhost:5173
+  admin:
+    email: admin@evaly.test
+    password: it-admin-password-123
+  storage:
+    content-dir: ../content/audio

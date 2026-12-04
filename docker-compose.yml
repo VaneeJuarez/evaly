@@ -1,0 +1,34 @@
+# Entorno de DESARROLLO LOCAL. No se usa en TEST ni en PROD (ver compose.test.yml y compose.prod.yml).
+#
+# Uso:
+#   1. Copia .env.example a .env y completa los valores (.env no se sube a git).
+#   2. docker compose -p evaly-dev up -d mysql
+#   3. Backend:  cd service && mvnw spring-boot:run -Dspring-boot.run.profiles=dev
+#   4. Frontend: cd client && npm run dev
+#
+# MySQL se publica en el puerto 3307 de tu equipo (el 3306 suele estar ocupado por un MySQL local).
+
+name: evaly-dev
+
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: evaly-mysql-dev
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: evaly_dev
+      MYSQL_USER: ${EVALY_DB_USER:?Define EVALY_DB_USER en .env}
+      MYSQL_PASSWORD: ${EVALY_DB_PASSWORD:?Define EVALY_DB_PASSWORD en .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Define MYSQL_ROOT_PASSWORD en .env}
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - evaly-mysql-dev:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p$$MYSQL_ROOT_PASSWORD"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  evaly-mysql-dev:

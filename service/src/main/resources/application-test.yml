@@ -1,0 +1,9 @@
+# Entorno TEST desplegado en la EC2 (HTTPS detrás del Nginx global).
+# No confundir con las pruebas automáticas, que usan el perfil "it".
+# Secretos, URL de la base y orígenes permitidos llegan por variables de entorno.
+
+evaly:
+  security:
+    cookie:
+      path: /api-evaly-test/
+      secure: true

@@ -1,0 +1,413 @@
+{
+  "_note": "CONTENIDO PROVISIONAL DE PRUEBA, escrito para demostrar el flujo de evaly. No es material oficial de TOEFL ni de ETS. Voces: F = en_US-lessac-medium, M = en_US-ryan-medium. 'answer' es el índice (desde 0) de la opción correcta.",
+  "listening": [
+    {
+      "code": "L1-LA-01", "level": "LEVEL_1", "part": "LISTENING_A",
+      "lines": [
+        { "voice": "F", "text": "Good morning, everyone. Before we begin today's lab session, please note that the spectrometer in room two-fourteen is being recalibrated. If your experiment requires it, you'll need to book a time slot in the afternoon through the department website." }
+      ],
+      "questions": [
+        { "type": "DETAIL", "stem": "What should students do if they need the spectrometer?",
+          "options": ["Reserve an afternoon slot online", "Use the equipment in another room", "Recalibrate it themselves before class", "Skip that part of the experiment"],
+          "answer": 0, "explanation": "La hablante dice que hay que reservar un horario por la tarde en el sitio web del departamento (\"book a time slot in the afternoon\")." }
+      ]
+    },
+    {
+      "code": "L1-LA-02", "level": "LEVEL_1", "part": "LISTENING_A",
+      "lines": [
+        { "voice": "M", "text": "The city council has approved a pilot program that converts unused parking lots into community gardens. Officials expect the gardens to reduce surface temperatures in nearby streets, although critics argue the project will make parking even harder downtown." }
+      ],
+      "questions": [
+        { "type": "MAIN_IDEA", "stem": "What is the announcement mainly about?",
+          "options": ["A new plan to turn parking lots into gardens", "A rise in temperatures across the city", "The cost of building new parking lots", "A protest organized by local critics"],
+          "answer": 0, "explanation": "El tema central es el programa piloto que convierte estacionamientos sin uso en huertos comunitarios; lo demás son detalles." }
+      ]
+    },
+    {
+      "code": "L1-LA-03", "level": "LEVEL_1", "part": "LISTENING_A",
+      "lines": [
+        { "voice": "F", "text": "I was planning to submit my thesis proposal this Friday, but my advisor suggested I collect another round of survey data first. Honestly, I think she's right. The sample I have now is too small to support my conclusions." }
+      ],
+      "questions": [
+        { "type": "INFERENCE", "stem": "What will the speaker probably do next?",
+          "options": ["Gather more survey responses", "Submit the proposal on Friday", "Look for a different advisor", "Change the topic of her thesis"],
+          "answer": 0, "explanation": "Ella está de acuerdo con su asesora en que la muestra es pequeña, así que lo probable es que recoja más datos antes de entregar." }
+      ]
+    },
+    {
+      "code": "L1-LA-04", "level": "LEVEL_1", "part": "LISTENING_A",
+      "lines": [
+        { "voice": "M", "text": "Attention, passengers. Due to scheduled maintenance on the bridge, the express line will run on the local track between Central Station and Harbor Street until ten p.m. Expect delays of approximately fifteen minutes." }
+      ],
+      "questions": [
+        { "type": "DETAIL", "stem": "Why will passengers experience delays?",
+          "options": ["Maintenance work is being done on a bridge", "Central Station is temporarily closed", "The express trains have mechanical problems", "Harbor Street is flooded"],
+          "answer": 0, "explanation": "El anuncio atribuye el retraso al mantenimiento programado del puente (\"scheduled maintenance on the bridge\")." }
+      ]
+    },
+    {
+      "code": "L1-LB-01", "level": "LEVEL_1", "part": "LISTENING_B",
+      "lines": [
+        { "voice": "F", "text": "I can't decide whether to take the statistics course this semester or wait until spring." },
+        { "voice": "M", "text": "If I were you, I'd take it now. Most of the upper-level courses list it as a prerequisite, so waiting could delay everything else." }
+      ],
+      "questions": [
+        { "type": "SUGGESTION", "stem": "What does the man suggest the woman do?",
+          "options": ["Enroll in the statistics course this semester", "Wait until spring to take statistics", "Ask the department to waive the prerequisite", "Take an upper-level course instead"],
+          "answer": 0, "explanation": "\"If I were you, I'd take it now\" es una sugerencia de inscribirse este semestre, porque el curso es prerrequisito de otros." }
+      ]
+    },
+    {
+      "code": "L1-LB-02", "level": "LEVEL_1", "part": "LISTENING_B",
+      "lines": [
+        { "voice": "M", "text": "The new library hours are great. Now we can study there until midnight." },
+        { "voice": "F", "text": "Sure, but they cut the weekend hours to make up for it. I do most of my reading on Sundays." }
+      ],
+      "questions": [
+        { "type": "OPINION", "stem": "What can be inferred about the woman?",
+          "options": ["She is not entirely pleased with the new schedule", "She prefers to study late at night", "She works at the library on weekends", "She did not know the hours had changed"],
+          "answer": 0, "explanation": "Con \"Sure, but...\" matiza el comentario positivo: el recorte de fin de semana la afecta, así que no está del todo contenta." }
+      ]
+    },
+    {
+      "code": "L1-LB-03", "level": "LEVEL_1", "part": "LISTENING_B",
+      "lines": [
+        { "voice": "F", "text": "Professor Lee said our lab reports can be submitted electronically from now on." },
+        { "voice": "M", "text": "Really? That's not what I heard. I thought that only applied to the graduate sections." }
+      ],
+      "questions": [
+        { "type": "SPEAKER_INTENTION", "stem": "What does the man mean?",
+          "options": ["He doubts the new rule applies to them", "He has already submitted his report online", "He agrees that electronic submission is easier", "He plans to ask for an extension"],
+          "answer": 0, "explanation": "\"That's not what I heard\" expresa desacuerdo: él cree que la regla solo aplica a los grupos de posgrado." }
+      ]
+    },
+    {
+      "code": "L1-LC-01", "level": "LEVEL_1", "part": "LISTENING_C",
+      "lines": [
+        { "voice": "M", "text": "Hi, Dr. Morales. Do you have a minute to talk about my research project on urban heat islands?" },
+        { "voice": "F", "text": "Of course. Last time you mentioned you were having trouble with the temperature data." },
+        { "voice": "M", "text": "Right. The sensors I placed downtown recorded much higher values than the weather station, and I'm not sure whether that's a real effect or a measurement error." },
+        { "voice": "F", "text": "Where exactly did you install them?" },
+        { "voice": "M", "text": "Mostly on metal poles near bus stops. They get direct sunlight in the afternoon." },
+        { "voice": "F", "text": "That could explain part of it. Metal surfaces absorb heat and radiate it back. You should add radiation shields to the sensors, or move a few of them to shaded locations, and compare the readings for at least two weeks." },
+        { "voice": "M", "text": "Two weeks? My draft is due at the end of the month." },
+        { "voice": "F", "text": "Then start tomorrow, and describe the limitation honestly in your methods section. A careful discussion of error is worth more than a dramatic result you can't defend." }
+      ],
+      "questions": [
+        { "type": "MAIN_IDEA", "stem": "What is the conversation mainly about?",
+          "options": ["A possible problem with the student's temperature measurements", "The causes of urban heat islands in general", "How to install a city weather station", "The deadline for the student's final exam"],
+          "answer": 0, "explanation": "Toda la conversación gira en torno a si los datos altos de temperatura son reales o un error de medición." },
+        { "type": "DETAIL", "stem": "Where did the student place most of the sensors?",
+          "options": ["On metal poles near bus stops", "On the roof of the weather station", "Inside shaded parks downtown", "On the walls of the science building"],
+          "answer": 0, "explanation": "El estudiante dice \"Mostly on metal poles near bus stops\"." },
+        { "type": "SUGGESTION", "stem": "What does the professor recommend?",
+          "options": ["Adding shields or moving some sensors and comparing the data", "Replacing all the sensors with new ones", "Asking for an extension on the draft", "Using only the weather station data"],
+          "answer": 0, "explanation": "La profesora sugiere poner protectores contra la radiación o mover algunos sensores a la sombra y comparar las lecturas." },
+        { "type": "INFERENCE", "stem": "What does the professor imply about the student's report?",
+          "options": ["Explaining the limitations clearly is more valuable than impressive results", "It should be shorter than originally planned", "It will not be accepted unless the effect is confirmed", "The methods section is already well written"],
+          "answer": 0, "explanation": "\"A careful discussion of error is worth more than a dramatic result\" implica que importa más reconocer las limitaciones." }
+      ]
+    },
+    {
+      "code": "L1-LC-02", "level": "LEVEL_1", "part": "LISTENING_C",
+      "lines": [
+        { "voice": "F", "text": "Excuse me, is this the career services office? I'd like some advice about summer internships." },
+        { "voice": "M", "text": "You're in the right place. What field are you interested in?" },
+        { "voice": "F", "text": "Environmental engineering. I've applied to three companies, but I haven't heard back from any of them." },
+        { "voice": "M", "text": "When did you send the applications?" },
+        { "voice": "F", "text": "About a month ago. I used the same cover letter for all three." },
+        { "voice": "M", "text": "That might be the issue. Recruiters can usually tell when a letter is generic. Try mentioning a specific project each company has worked on and explain how your coursework connects to it." },
+        { "voice": "F", "text": "That makes sense. Should I contact the companies again?" },
+        { "voice": "M", "text": "A short, polite follow-up email is fine. And come to our workshop on Thursday. We'll review resumes one on one." }
+      ],
+      "questions": [
+        { "type": "DETAIL", "stem": "Why does the student visit the office?",
+          "options": ["To get advice about internship applications", "To apply for a job at the career office", "To change her major to engineering", "To register for a Thursday class"],
+          "answer": 0, "explanation": "Ella dice al inicio que quiere consejo sobre prácticas de verano (\"advice about summer internships\")." },
+        { "type": "INFERENCE", "stem": "What does the advisor think may be the problem?",
+          "options": ["Her cover letter was too general", "She applied to too many companies", "Her grades in engineering are too low", "She sent her applications too late"],
+          "answer": 0, "explanation": "Él señala que usar la misma carta para todas las empresas la hace parecer genérica." },
+        { "type": "SUGGESTION", "stem": "What does the advisor say about contacting the companies again?",
+          "options": ["A brief follow-up email is acceptable", "She should call them every week", "She should wait until the end of summer", "It would make a bad impression"],
+          "answer": 0, "explanation": "Dice \"A short, polite follow-up email is fine\"." },
+        { "type": "DETAIL", "stem": "What will happen at the workshop on Thursday?",
+          "options": ["Advisors will review resumes individually", "Companies will interview students", "Students will write cover letters as a group", "Engineers will present their projects"],
+          "answer": 0, "explanation": "\"We'll review resumes one on one\": revisarán currículums de forma individual." }
+      ]
+    },
+    {
+      "code": "L2-LA-01", "level": "LEVEL_2", "part": "LISTENING_A",
+      "lines": [
+        { "voice": "F", "text": "Hi, this is a message for Daniel. Your new glasses are ready. You can pick them up any day this week before six o'clock. Please bring your receipt." }
+      ],
+      "questions": [
+        { "type": "DETAIL", "stem": "What does Daniel need to bring?",
+          "options": ["His receipt", "His old glasses", "His ID card", "Some money"],
+          "answer": 0, "explanation": "El mensaje termina con \"Please bring your receipt\"." }
+      ]
+    },
+    {
+      "code": "L2-LA-02", "level": "LEVEL_2", "part": "LISTENING_A",
+      "lines": [
+        { "voice": "M", "text": "Welcome to Green Market. Today, all fruit and vegetables are twenty percent off. The offer ends at three p.m., so don't miss it." }
+      ],
+      "questions": [
+        { "type": "DETAIL", "stem": "When does the offer end?",
+          "options": ["At three in the afternoon", "At the end of the week", "Tomorrow morning", "At closing time"],
+          "answer": 0, "explanation": "El anuncio dice \"The offer ends at three p.m.\"." }
+      ]
+    },
+    {
+      "code": "L2-LA-03", "level": "LEVEL_2", "part": "LISTENING_A",
+      "lines": [
+        { "voice": "F", "text": "I usually ride my bike to work, but it's raining a lot today, so I'm going to take the bus. I hope it isn't too crowded." }
+      ],
+      "questions": [
+        { "type": "DETAIL", "stem": "Why is the woman taking the bus today?",
+          "options": ["Because of the rain", "Because her bike is broken", "Because she is late", "Because the bus is free"],
+          "answer": 0, "explanation": "Ella explica que hoy llueve mucho (\"it's raining a lot today\")." }
+      ]
+    },
+    {
+      "code": "L2-LB-01", "level": "LEVEL_2", "part": "LISTENING_B",
+      "lines": [
+        { "voice": "M", "text": "I'm so hungry. Do you want to get a pizza?" },
+        { "voice": "F", "text": "We had pizza yesterday. How about that new Mexican place on the corner?" }
+      ],
+      "questions": [
+        { "type": "SUGGESTION", "stem": "What does the woman suggest?",
+          "options": ["Eating at a Mexican restaurant", "Ordering pizza again", "Cooking dinner at home", "Waiting until later to eat"],
+          "answer": 0, "explanation": "\"How about that new Mexican place?\" es una sugerencia de ir al restaurante mexicano." }
+      ]
+    },
+    {
+      "code": "L2-LB-02", "level": "LEVEL_2", "part": "LISTENING_B",
+      "lines": [
+        { "voice": "F", "text": "Did you like the movie last night?" },
+        { "voice": "M", "text": "The actors were good, but it was way too long. I almost fell asleep." }
+      ],
+      "questions": [
+        { "type": "OPINION", "stem": "What is the man's opinion of the movie?",
+          "options": ["It was too long", "It was very exciting", "The actors were bad", "He did not see it"],
+          "answer": 0, "explanation": "Reconoce que los actores eran buenos, pero dice que era demasiado larga (\"way too long\")." }
+      ]
+    },
+    {
+      "code": "L2-LC-01", "level": "LEVEL_2", "part": "LISTENING_C",
+      "lines": [
+        { "voice": "F", "text": "Hi, Mark. Are you ready for the trip to the mountains on Saturday?" },
+        { "voice": "M", "text": "Almost. I bought new boots, but I still need a warm jacket. The weather report says it will be very cold at night." },
+        { "voice": "F", "text": "You can borrow my brother's jacket. He isn't coming this time." },
+        { "voice": "M", "text": "Thanks, that's great. What time are we leaving?" },
+        { "voice": "F", "text": "At six in the morning. We want to arrive before lunch, so please don't be late." },
+        { "voice": "M", "text": "Six? That's early. Okay, I'll go to bed early on Friday." },
+        { "voice": "F", "text": "Good idea. And bring some snacks. There are no stores near the cabin." }
+      ],
+      "questions": [
+        { "type": "MAIN_IDEA", "stem": "What are the speakers mainly talking about?",
+          "options": ["Plans for a trip to the mountains", "Buying new clothes for winter", "Her brother's new job", "A problem with their cabin"],
+          "answer": 0, "explanation": "Hablan de los preparativos del viaje a las montañas del sábado." },
+        { "type": "DETAIL", "stem": "What does Mark still need?",
+          "options": ["A warm jacket", "New boots", "A sleeping bag", "A map"],
+          "answer": 0, "explanation": "Mark dice que ya compró botas, pero aún necesita una chamarra abrigadora (\"a warm jacket\")." },
+        { "type": "DETAIL", "stem": "What time will they leave?",
+          "options": ["At six in the morning", "Before lunch", "On Friday night", "At noon"],
+          "answer": 0, "explanation": "Ella responde \"At six in the morning\"." },
+        { "type": "INFERENCE", "stem": "Why should Mark bring snacks?",
+          "options": ["There are no stores close to the cabin", "The trip is very long", "Her brother is hungry", "Food at the cabin is expensive"],
+          "answer": 0, "explanation": "Ella explica que no hay tiendas cerca de la cabaña." }
+      ]
+    }
+  ],
+  "grammar": [
+    { "code": "L1-SC-01", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "Had the committee reviewed the data more carefully, it _____ the error before publication.",
+      "options": ["would have noticed", "would notice", "will have noticed", "had noticed"], "answer": 0,
+      "explanation": "Condicional tipo 3 con inversión: \"Had + participio\" pide \"would have + participio\" en la otra cláusula." },
+    { "code": "L1-SC-02", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "The researchers insisted that every participant _____ the consent form before the session.",
+      "options": ["sign", "signs", "signed", "would signing"], "answer": 0,
+      "explanation": "Después de verbos como \"insist that\" se usa el subjuntivo: el verbo en forma base (\"sign\")." },
+    { "code": "L1-SC-03", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "Not only _____ the deadline, but they also exceeded the budget.",
+      "options": ["did they miss", "they missed", "they did miss", "missed they"], "answer": 0,
+      "explanation": "\"Not only\" al inicio provoca inversión con auxiliar: \"did they miss\"." },
+    { "code": "L1-SC-04", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "The theory, _____ was first proposed in 1915, is still debated today.",
+      "options": ["which", "what", "that", "who"], "answer": 0,
+      "explanation": "En una cláusula relativa no restrictiva (entre comas) sobre una cosa se usa \"which\", no \"that\"." },
+    { "code": "L1-SC-05", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "By the time the results are published, the team _____ on the project for five years.",
+      "options": ["will have been working", "has been working", "will work", "had worked"], "answer": 0,
+      "explanation": "Una duración que llegará hasta un momento futuro usa el futuro perfecto continuo." },
+    { "code": "L1-SC-06", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "_____ the limited funding, the laboratory produced remarkable results.",
+      "options": ["Despite", "Although", "Because", "However"], "answer": 0,
+      "explanation": "\"Despite\" va seguido de un sustantivo (\"the limited funding\"); \"although\" necesitaría una oración completa." },
+    { "code": "L1-SC-07", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "The samples need _____ at a constant temperature.",
+      "options": ["to be stored", "storing them", "to store", "be stored"], "answer": 0,
+      "explanation": "Las muestras no se almacenan a sí mismas: se requiere el infinitivo pasivo \"to be stored\"." },
+    { "code": "L1-SC-08", "level": "LEVEL_1", "part": "SENTENCE_COMPLETION",
+      "stem": "Rarely _____ such a significant discovery in this field.",
+      "options": ["have scientists made", "scientists have made", "scientists made", "made scientists"], "answer": 0,
+      "explanation": "Adverbios negativos como \"rarely\" al inicio provocan inversión sujeto-auxiliar." },
+    { "code": "L1-EI-01", "level": "LEVEL_1", "part": "ERROR_IDENTIFICATION",
+      "stem": "The number of students who has enrolled in online courses increased sharply last year.",
+      "options": ["The number of", "who has enrolled", "in online courses", "increased sharply"], "answer": 1,
+      "explanation": "\"who\" se refiere a \"students\" (plural), así que debe ser \"who have enrolled\"." },
+    { "code": "L1-EI-02", "level": "LEVEL_1", "part": "ERROR_IDENTIFICATION",
+      "stem": "Neither the manager nor the employees was informed about the changes in the policy.",
+      "options": ["Neither the manager", "nor the employees", "was informed", "in the policy"], "answer": 2,
+      "explanation": "Con \"neither... nor\" el verbo concuerda con el sujeto más cercano (\"employees\"): \"were informed\"." },
+    { "code": "L1-EI-03", "level": "LEVEL_1", "part": "ERROR_IDENTIFICATION",
+      "stem": "Each of the proposals were carefully evaluated by an independent panel of experts.",
+      "options": ["Each of the proposals", "were carefully evaluated", "by an independent", "panel of experts"], "answer": 1,
+      "explanation": "El sujeto es \"each\" (singular): \"was carefully evaluated\"." },
+    { "code": "L1-EI-04", "level": "LEVEL_1", "part": "ERROR_IDENTIFICATION",
+      "stem": "Having finished the experiment, the results were sent to the journal for review.",
+      "options": ["Having finished", "the experiment", "the results were sent", "for review"], "answer": 2,
+      "explanation": "Modificador mal colocado: los resultados no terminaron el experimento. Debe aparecer quién lo hizo (\"the team sent the results\")." },
+    { "code": "L1-EI-05", "level": "LEVEL_1", "part": "ERROR_IDENTIFICATION",
+      "stem": "The professor suggested that we should to revise the introduction before submitting it.",
+      "options": ["The professor suggested", "should to revise", "the introduction", "before submitting it"], "answer": 1,
+      "explanation": "Después de un modal no va \"to\": \"should revise\"." },
+    { "code": "L1-EI-06", "level": "LEVEL_1", "part": "ERROR_IDENTIFICATION",
+      "stem": "Despite of the heavy rain, the field researchers continued collecting samples.",
+      "options": ["Despite of", "the heavy rain", "continued collecting", "samples"], "answer": 0,
+      "explanation": "\"Despite\" no lleva \"of\". Se dice \"despite the heavy rain\" o \"in spite of the heavy rain\"." },
+    { "code": "L2-SC-01", "level": "LEVEL_2", "part": "SENTENCE_COMPLETION",
+      "stem": "She _____ to the university every day.",
+      "options": ["goes", "go", "going", "gone"], "answer": 0,
+      "explanation": "Presente simple con tercera persona del singular: \"she goes\"." },
+    { "code": "L2-SC-02", "level": "LEVEL_2", "part": "SENTENCE_COMPLETION",
+      "stem": "We _____ dinner when the phone rang.",
+      "options": ["were having", "have", "are having", "had have"], "answer": 0,
+      "explanation": "Una acción en progreso interrumpida por otra en pasado usa el pasado continuo." },
+    { "code": "L2-SC-03", "level": "LEVEL_2", "part": "SENTENCE_COMPLETION",
+      "stem": "This bag is _____ than the blue one.",
+      "options": ["heavier", "more heavy", "heaviest", "heavy"], "answer": 0,
+      "explanation": "Comparativo de un adjetivo corto terminado en -y: \"heavier\"." },
+    { "code": "L2-SC-04", "level": "LEVEL_2", "part": "SENTENCE_COMPLETION",
+      "stem": "I have lived in this city _____ 2019.",
+      "options": ["since", "for", "from", "during"], "answer": 0,
+      "explanation": "Con un punto de inicio (un año) se usa \"since\"; \"for\" se usa con duraciones." },
+    { "code": "L2-SC-05", "level": "LEVEL_2", "part": "SENTENCE_COMPLETION",
+      "stem": "If it _____ tomorrow, we will stay at home.",
+      "options": ["rains", "will rain", "rained", "raining"], "answer": 0,
+      "explanation": "Condicional tipo 1: \"if\" + presente simple, y \"will\" en la otra cláusula." },
+    { "code": "L2-SC-06", "level": "LEVEL_2", "part": "SENTENCE_COMPLETION",
+      "stem": "There isn't _____ milk in the fridge.",
+      "options": ["any", "some", "many", "a"], "answer": 0,
+      "explanation": "En oraciones negativas con sustantivos incontables se usa \"any\"." },
+    { "code": "L2-EI-01", "level": "LEVEL_2", "part": "ERROR_IDENTIFICATION",
+      "stem": "My brother don't like to wake up early on weekends.",
+      "options": ["My brother", "don't like", "to wake up", "on weekends"], "answer": 1,
+      "explanation": "Con tercera persona del singular se usa \"doesn't\": \"My brother doesn't like\"." },
+    { "code": "L2-EI-02", "level": "LEVEL_2", "part": "ERROR_IDENTIFICATION",
+      "stem": "Yesterday I go to the supermarket with my mother.",
+      "options": ["Yesterday", "I go", "to the supermarket", "with my mother"], "answer": 1,
+      "explanation": "\"Yesterday\" pide pasado simple: \"I went\"." },
+    { "code": "L2-EI-03", "level": "LEVEL_2", "part": "ERROR_IDENTIFICATION",
+      "stem": "There are many informations about the course on the website.",
+      "options": ["There are", "many informations", "about the course", "on the website"], "answer": 1,
+      "explanation": "\"Information\" es incontable: \"a lot of information\" (y \"There is\")." },
+    { "code": "L2-EI-04", "level": "LEVEL_2", "part": "ERROR_IDENTIFICATION",
+      "stem": "She is more taller than her older sister.",
+      "options": ["She is", "more taller", "than", "her older sister"], "answer": 1,
+      "explanation": "\"Taller\" ya es comparativo; no se combina con \"more\"." }
+  ],
+  "reading": [
+    {
+      "code": "L1-RP-01", "level": "LEVEL_1", "title": "Bioluminescence in the Deep Ocean",
+      "content": "Below a depth of about one thousand meters, sunlight no longer penetrates the ocean, yet the darkness is far from complete. An estimated three quarters of the animals living there are capable of bioluminescence, the production of light through a chemical reaction inside their bodies. In most cases, an enzyme called luciferase acts on a molecule known as luciferin, releasing energy in the form of visible light.\n\nScientists have identified several functions for this ability. Some predators, such as the anglerfish, use a glowing lure to attract prey close enough to be captured. Other species rely on light for defense: certain shrimp release a bright cloud that confuses attackers, giving the shrimp time to escape. Perhaps the most subtle strategy is counter-illumination. Animals that swim in the dim upper layers produce light on their undersides that matches the faint glow from above, which makes their silhouettes nearly invisible to predators looking up.\n\nResearchers studying these organisms face considerable obstacles. Many deep-sea species are damaged by the changes in pressure and temperature when they are brought to the surface, so their behavior must be observed with remotely operated vehicles. Even then, the vehicles' own lights can disturb the animals. For this reason, some teams now use cameras sensitive enough to record bioluminescence without any additional illumination.\n\nThe study of bioluminescence has also produced practical benefits. Proteins derived from luminous organisms are widely used in medical research to track how cells grow and how diseases spread, demonstrating that discoveries in remote environments can have unexpected applications.",
+      "questions": [
+        { "type": "MAIN_IDEA", "stem": "What is the passage mainly about?",
+          "options": ["How and why deep-sea animals produce light, and how it is studied", "The chemical structure of the enzyme luciferase", "The dangers that deep-sea exploration poses to researchers", "The hunting techniques of the anglerfish"],
+          "answer": 0, "explanation": "El texto explica qué es la bioluminiscencia, sus funciones, cómo se estudia y sus aplicaciones; las demás opciones son detalles." },
+        { "type": "SUPPORTING_DETAIL", "stem": "According to the passage, how do certain shrimp use light?",
+          "options": ["To confuse attackers while they escape", "To attract prey toward them", "To communicate with other shrimp", "To find food in the dark"],
+          "answer": 0, "explanation": "El segundo párrafo dice que ciertos camarones liberan una nube brillante que confunde a los atacantes." },
+        { "type": "VOCABULARY_IN_CONTEXT", "stem": "The word \"subtle\" in paragraph 2 is closest in meaning to",
+          "options": ["not obvious", "dangerous", "common", "simple"],
+          "answer": 0, "explanation": "La contrailuminación funciona porque es difícil de notar; \"subtle\" significa sutil, poco evidente." },
+        { "type": "INFERENCE", "stem": "What can be inferred about counter-illumination?",
+          "options": ["It is most useful for animals that are seen from below", "It is used mainly by predators to catch prey", "It only works in complete darkness", "It requires light from the vehicles of researchers"],
+          "answer": 0, "explanation": "Sirve para ocultar la silueta ante depredadores que miran hacia arriba, es decir, ante quienes observan desde abajo." },
+        { "type": "AUTHOR_PURPOSE", "stem": "Why does the author mention medical research in the last paragraph?",
+          "options": ["To show that studying bioluminescence has practical uses", "To criticize the cost of deep-sea exploration", "To explain how diseases spread in the ocean", "To compare doctors with marine biologists"],
+          "answer": 0, "explanation": "El último párrafo presenta beneficios prácticos inesperados de estas investigaciones." }
+      ]
+    },
+    {
+      "code": "L1-RP-02", "level": "LEVEL_1", "title": "The Psychology of Habit Formation",
+      "content": "Psychologists define a habit as a behavior that is triggered automatically by a specific context, with little conscious decision-making. Although people often believe that habits are formed in a fixed period, such as twenty-one days, research suggests the process is far more variable. In one well-known study, participants needed anywhere from eighteen to more than two hundred days before a new behavior, like drinking water after breakfast, became automatic.\n\nThe formation of a habit depends largely on repetition in a stable context. When the same action is performed repeatedly in the same situation, the brain gradually associates the cue with the response. Over time, control of the behavior shifts from regions involved in deliberate planning to those that support automatic routines. This shift explains why habits can persist even when a person no longer values the original goal.\n\nBecause habits rely on context, changes in environment can be a powerful tool. People who move to a new city or start a new job often find it easier to adopt healthier routines, since the cues that triggered their old behaviors are no longer present. Some researchers call this the \"habit discontinuity\" effect. It suggests that interventions designed to change behavior may be more successful if they are timed to coincide with major life transitions.\n\nCritics caution, however, that focusing only on habits may overlook the role of motivation and social influence. A person surrounded by others who exercise regularly, for instance, may adopt that behavior faster than someone who relies solely on repetition. Most experts therefore recommend combining stable cues with social support.",
+      "questions": [
+        { "type": "SUPPORTING_DETAIL", "stem": "According to the passage, how long does it take to form a habit?",
+          "options": ["The time varies widely from person to person", "Exactly twenty-one days", "At least two hundred days", "Less than three weeks in most cases"],
+          "answer": 0, "explanation": "El estudio citado encontró entre 18 y más de 200 días: el proceso es muy variable." },
+        { "type": "REFERENCE", "stem": "The word \"those\" in paragraph 2 refers to",
+          "options": ["regions of the brain", "habits", "people", "goals"],
+          "answer": 0, "explanation": "\"those that support automatic routines\" retoma \"regions\": regiones del cerebro." },
+        { "type": "INFERENCE", "stem": "What can be inferred about people who move to a new city?",
+          "options": ["They may find it easier to change their routines", "They usually lose their motivation to exercise", "They form habits in exactly the same way as before", "They should avoid starting new jobs"],
+          "answer": 0, "explanation": "Al desaparecer las señales que activaban los hábitos antiguos, adoptar rutinas nuevas resulta más fácil." },
+        { "type": "VOCABULARY_IN_CONTEXT", "stem": "The word \"coincide\" in paragraph 3 is closest in meaning to",
+          "options": ["happen at the same time", "be replaced", "be avoided", "become difficult"],
+          "answer": 0, "explanation": "Programar las intervenciones para que \"coincidan\" con transiciones de vida significa que ocurran al mismo tiempo." },
+        { "type": "AUTHOR_PURPOSE", "stem": "Why does the author mention critics in the last paragraph?",
+          "options": ["To present a limitation of focusing only on habits", "To prove that habits cannot be changed", "To reject the habit discontinuity effect", "To describe a new study about motivation"],
+          "answer": 0, "explanation": "Los críticos señalan que centrarse solo en hábitos deja de lado la motivación y la influencia social." }
+      ]
+    },
+    {
+      "code": "L2-RP-01", "level": "LEVEL_2", "title": "A New Community Library",
+      "content": "Last spring, the small town of Riverside opened a new community library. Before that, people had to drive forty minutes to the nearest library in the city. Many families did not have time to make the trip, so children often read the same few books again and again.\n\nThe new library is in an old train station that was empty for many years. Volunteers painted the walls, built shelves, and collected more than five thousand books from donations. The building still has the original station clock, which has become a popular place for photos.\n\nThe library is open six days a week. In addition to lending books, it offers free computer classes for older adults and a reading hour for children every Saturday morning. Students also use the quiet study room after school, especially before exams.\n\nThe librarian, Ms. Ortega, says the project has changed the town. \"People come here to read, but they also come to meet their neighbors,\" she explains. Next year, the town hopes to add a small garden behind the building where visitors can read outside.",
+      "questions": [
+        { "type": "MAIN_IDEA", "stem": "What is the passage mainly about?",
+          "options": ["A new library and how it helps a small town", "The history of trains in Riverside", "How to become a library volunteer", "A garden behind an old building"],
+          "answer": 0, "explanation": "El texto describe la nueva biblioteca de Riverside y lo que ofrece a la comunidad." },
+        { "type": "SUPPORTING_DETAIL", "stem": "Where is the new library?",
+          "options": ["In an old train station", "In the city center", "Next to the school", "In a new building by the river"],
+          "answer": 0, "explanation": "El segundo párrafo dice que está en una antigua estación de tren." },
+        { "type": "REFERENCE", "stem": "The word \"which\" in paragraph 2 refers to",
+          "options": ["the original station clock", "the building", "the shelves", "the donations"],
+          "answer": 0, "explanation": "Lo que se volvió un lugar popular para fotos es el reloj original de la estación." },
+        { "type": "VOCABULARY_IN_CONTEXT", "stem": "The word \"donations\" in paragraph 2 is closest in meaning to",
+          "options": ["gifts", "loans", "sales", "orders"],
+          "answer": 0, "explanation": "Los libros se reunieron a partir de regalos de la gente: \"donations\" son donativos." },
+        { "type": "INFERENCE", "stem": "What can be inferred from Ms. Ortega's words?",
+          "options": ["The library has become a place for people to socialize", "Most visitors do not like reading", "The library needs more volunteers", "The library will close next year"],
+          "answer": 0, "explanation": "Ella dice que la gente también va a encontrarse con sus vecinos: la biblioteca es un punto de reunión." }
+      ]
+    }
+  ],
+  "speaking": [
+    { "code": "L1-SP-01", "level": "LEVEL_1", "taskNumber": 1, "taskType": "READ_ALOUD", "voice": "F",
+      "prompt": "Read the following text aloud. First, listen to the reference recording.",
+      "readingText": "Many universities now encourage students to take part in research during their first years of study. Working in a laboratory allows them to apply theoretical knowledge, develop critical thinking, and build professional relationships with faculty members. These experiences often help students decide which field they want to pursue.",
+      "keywords": [] },
+    { "code": "L1-SP-02", "level": "LEVEL_1", "taskNumber": 2, "taskType": "INDEPENDENT",
+      "prompt": "Some people believe that university education should be free for everyone. Others think students should pay for part of it. Which view do you agree with? Explain your opinion with specific reasons and examples.",
+      "keywords": ["university", "free", "pay", "education", "students", "cost", "government", "tuition", "opportunity", "money"] },
+    { "code": "L1-SP-03", "level": "LEVEL_1", "taskNumber": 3, "taskType": "INDEPENDENT",
+      "prompt": "Describe a technology that has changed the way people learn. Explain how it has changed learning and whether you think the change has been positive overall.",
+      "keywords": ["technology", "learn", "learning", "internet", "online", "students", "information", "positive", "change", "access"] },
+    { "code": "L1-SP-04", "level": "LEVEL_1", "taskNumber": 4, "taskType": "INTEGRATED",
+      "prompt": "Ana and Leo are working on a group project that is due in three days. Ana wants to divide the tasks and work separately to save time. Leo thinks they should meet every day to make sure the final report is consistent. Describe the problem, propose a solution, and explain why it would work.",
+      "keywords": ["project", "divide", "tasks", "meet", "report", "time", "deadline", "consistent", "team", "solution"] },
+    { "code": "L2-SP-01", "level": "LEVEL_2", "taskNumber": 1, "taskType": "READ_ALOUD", "voice": "M",
+      "prompt": "Read the following text aloud. First, listen to the reference recording.",
+      "readingText": "On weekends, I like to visit the park near my house. I usually go in the morning, when it is quiet. I walk around the lake, look at the birds, and sometimes I read a book under a big tree.",
+      "keywords": [] },
+    { "code": "L2-SP-02", "level": "LEVEL_2", "taskNumber": 2, "taskType": "INDEPENDENT",
+      "prompt": "What is your favorite place in your city? Describe it and explain why you like it.",
+      "keywords": ["place", "city", "like", "favorite", "because", "go", "people", "beautiful", "visit", "time"] },
+    { "code": "L2-SP-03", "level": "LEVEL_2", "taskNumber": 3, "taskType": "INDEPENDENT",
+      "prompt": "Do you prefer to study alone or with friends? Give reasons for your answer.",
+      "keywords": ["study", "alone", "friends", "prefer", "because", "help", "quiet", "learn", "focus", "together"] },
+    { "code": "L2-SP-04", "level": "LEVEL_2", "taskNumber": 4, "taskType": "INTEGRATED",
+      "prompt": "Two friends want to go out on Saturday. Sara wants to go to the cinema, but Tom wants to play soccer in the park. Describe their problem and suggest a solution. Explain why it is a good idea.",
+      "keywords": ["cinema", "soccer", "park", "saturday", "friends", "movie", "both", "time", "afternoon", "idea"] }
+  ]
+}

@@ -1,0 +1,27 @@
+# Secretos: nunca se suben
+.env
+.env.*
+!.env.example
+# Rutas públicas del frontend por entorno (sin secretos)
+!client/.env.development
+*.pem
+*.key
+
+# Backend (Maven)
+service/target/
+service/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend (Node)
+client/node_modules/
+client/dist/
+client/coverage/
+
+# IDEs y sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Grabaciones locales de desarrollo
+data/

@@ -1,0 +1,59 @@
+# Configuración base, común a todos los entornos.
+# No tiene un perfil por defecto: se debe arrancar con un perfil explícito (dev, test o prod).
+# Los valores sin default (${VAR}) son obligatorios: si faltan, el backend no arranca.
+
+spring:
+  application:
+    name: evaly-service
+  datasource:
+    url: ${EVALY_DB_URL}
+    username: ${EVALY_DB_USER}
+    password: ${EVALY_DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate   # Flyway es dueño del esquema; Hibernate solo lo valida
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+evaly:
+  security:
+    jwt:
+      secret: ${EVALY_JWT_SECRET}        # mínimo 32 bytes; distinto en cada entorno
+      ttl: ${EVALY_JWT_TTL:8h}
+      issuer: evaly
+    cookie:
+      name: EVALY_AUTH
+      path: ${EVALY_COOKIE_PATH}         # ruta pública de la API, por ejemplo /api-evaly/
+      secure: ${EVALY_COOKIE_SECURE:true}
+      same-site: Lax
+    csrf:
+      cookie-name: EVALY_XSRF
+      header-name: X-XSRF-TOKEN
+    allowed-origins: ${EVALY_ALLOWED_ORIGINS}   # separados por coma, por ejemplo https://midominio.org
+  admin:
+    email: ${EVALY_ADMIN_EMAIL:}
+    password: ${EVALY_ADMIN_PASSWORD:}
+  exam:
+    latency-tolerance: 5s        # A19: margen tras el límite de una sección
+    upload-window: 30s           # Q4: margen para terminar de subir una grabación
+  speaking:
+    read-aloud:                  # §7.3, provisional: clamp(ceil5(d × 1.5), 30, 90)
+      factor: 1.5
+      min-seconds: 30
+      max-seconds: 90
+      round-to: 5
+  storage:
+    content-dir: ${EVALY_CONTENT_DIR}   # carpeta content/audio (en Docker, montada como solo lectura)

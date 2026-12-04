@@ -1,0 +1,8 @@
+# Entorno PROD desplegado en la EC2 (HTTPS detrás del Nginx global).
+# Secretos, URL de la base y orígenes permitidos llegan por variables de entorno.
+
+evaly:
+  security:
+    cookie:
+      path: /api-evaly/
+      secure: true

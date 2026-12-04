@@ -1,0 +1,19 @@
+# Desarrollo local (http://localhost). Lee los secretos del archivo .env de la raíz del repositorio,
+# que no se sube a git. Ver .env.example.
+
+spring:
+  config:
+    import:
+      - optional:file:../.env[.properties]
+      - optional:file:.env[.properties]
+  datasource:
+    url: ${EVALY_DB_URL:jdbc:mysql://localhost:3306/evaly_dev}
+
+evaly:
+  security:
+    cookie:
+      path: /api/
+      secure: false          # http://localhost no usa HTTPS
+    allowed-origins: http://localhost:5173
+  storage:
+    content-dir: ${EVALY_CONTENT_DIR:../content/audio}   # relativo a service/, donde corre Maven
